@@ -33,6 +33,7 @@ I’m passionate about:
 - Solving DSA problems 🧠
 - Building full-stack web apps 🌐
 - Learning AI/ML and applying it in creative ways 🤖
+- Enhancing my problem-solving skills by studying System Design and real-world architectures⚙️ 
 - Exploring and experimenting with new technologies 🔍
 
 ---
